@@ -227,3 +227,29 @@ button, input { font: inherit; }
   .ala-card { min-height: 260px; }
   .hours { align-items: flex-start; flex-direction: column; }
 }
+
+.site-header__inner {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr; /* kiri | tengah | kanan */
+  align-items: center;
+  gap: 16px;
+  padding: 12px 24px;
+}
+
+.brand {
+  grid-column: 1;
+  justify-self: start;
+}
+
+.desktop-nav {
+  grid-column: 2;
+  justify-self: center; /* ini kunci agar nav benar-benar di tengah */
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.menu-toggle {
+  grid-column: 3;
+  justify-self: end;
+}

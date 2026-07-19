@@ -21,7 +21,7 @@ export function SiteFooter() {
         </div>
         <div className="footer-meta">
           <div className="socials" aria-label="Media sosial"><a href="#" aria-label="Instagram"><Camera /></a><a href="#" aria-label="Komunitas"><Users /></a><a href="#" aria-label="WhatsApp"><MessageCircle /></a></div>
-          <p>© 2026 Taman Luku. All rights reserved.</p>
+          <p>© 2026 Codeplay. All rights reserved.</p>
         </div>
       </div>
     </footer>
