@@ -36,7 +36,7 @@ export function SiteFooter() {
           <h3>Hubungi Kami</h3>
           <div className="footer-links">
             <p>
-              JJl. Kaliurang km 14,5, Lodadi, Umbulmartani, Kec. Ngemplak,
+              Jl. Kaliurang km 14,5, Lodadi, Umbulmartani, Kec. Ngemplak,
               Kabupaten Sleman, Daerah Istimewa Yogyakarta 55584, Indonesia
             </p>
             <a
