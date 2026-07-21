@@ -160,7 +160,7 @@ button, input { font: inherit; }
 .menu-page { padding-block: 48px 100px; }
 .menu-toolbar { position: sticky; top: 10px; z-index: 20; display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-bottom: 64px; border: 1px solid #263f2d; border-radius: 18px; padding: 12px; background: color-mix(in srgb, var(--background) 94%, transparent); backdrop-filter: blur(12px); }
 .menu-toolbar nav { display: flex; gap: 10px; }
-.menu-toolbar .filter-pill:first-child { background: var(--primary); color: var(--primary-foreground); }
+/* .menu-toolbar .filter-pill:first-child { background: var(--primary); color: var(--primary-foreground); } */
 .menu-search { min-width: 230px; display: flex; align-items: center; gap: 9px; border: 1px solid #315137; border-radius: 999px; padding: 8px 14px; }
 .menu-search svg { width: 17px; color: var(--primary); }
 .menu-search input { width: 100%; border: 0; outline: 0; background: transparent; color: var(--foreground); }
