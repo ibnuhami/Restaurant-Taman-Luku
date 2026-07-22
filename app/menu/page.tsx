@@ -21,10 +21,7 @@ export default function MenuPage() {
         <MenuCatalog />
         <aside className="hours">
           <span>
-            <Clock /> Senin–Jumat: 10.00–22.00
-          </span>
-          <span>
-            <Clock /> Sabtu–Minggu: 10.00–22.00
+            <Clock /> Senin-Minggu: 10.00–22.00
           </span>
           <a
             href="https://wa.me/6281243977899"
