@@ -128,7 +128,12 @@ export default function HomePage() {
             privat bernuansa lilin.
           </p>
         </div>
-        <a className="btn btn-primary" href="tel:+6281123456789">
+        <a
+          className="btn btn-primary"
+          href="https://wa.me/6281243977899"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
           Book a table
         </a>
       </section>
