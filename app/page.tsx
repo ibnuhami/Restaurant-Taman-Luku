@@ -5,6 +5,7 @@ import { ImageCard } from "@/components/taman-luku/image-card";
 import { SiteFooter } from "@/components/taman-luku/site-footer";
 import { SiteHeader } from "@/components/taman-luku/site-header";
 import { dishes, images } from "@/lib/taman-luku-data";
+import { formatRupiah } from "@/lib/utils";
 
 export default function HomePage() {
   return (
@@ -110,6 +111,9 @@ export default function HomePage() {
                 </div>
                 <h3>{dish.name}</h3>
                 <p>{dish.description}</p>
+                {dish.price != null ? (
+                  <strong>{formatRupiah(dish.price)}</strong>
+                ) : null}
               </article>
             ))}
         </div>

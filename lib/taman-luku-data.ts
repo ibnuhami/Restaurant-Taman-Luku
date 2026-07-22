@@ -6,7 +6,6 @@ import gazebo3 from "@assets/views/gazebo_taman_luku_3.webp";
 import partyRestaurant from "@assets/views/hiburan-resto-taman-luku.webp";
 import menu2 from "@assets/products/menu-2.webp";
 import menu3 from "@assets/products/menu-3.webp";
-import menu4 from "@assets/products/menu-4.webp";
 import menu8 from "@assets/products/menu-8.webp";
 import menu10 from "@assets/products/menu-10.webp";
 import menu14 from "@assets/products/menu-14.webp";
@@ -31,6 +30,11 @@ import menu49 from "@assets/products/menu-49.webp";
 import menu50 from "@assets/products/menu-50.webp";
 import menu51 from "@assets/products/menu-51.webp";
 import menu52 from "@assets/products/menu-52.webp";
+import menu32 from "@assets/products/menu-32.webp";
+import menu38 from "@assets/products/menu-38.webp";
+import menu44 from "@assets/products/menu-44.webp";
+import menu45 from "@assets/products/menu-45.webp";
+import menu47 from "@assets/products/menu-47.webp";
 
 import familyPhoto from "@assets/views/family-photo-taman-luku.webp";
 import gazeboSingle from "@assets/views/gazebo_taman_luku_2.webp";
@@ -91,20 +95,15 @@ export const dishes = [
       "Unggas bumbu kuning yang digoreng garing, disajikan bersama lalapan segar.",
     image: menu2.src,
     fav: true,
-  },
-  {
-    name: "Urap Sayur",
-    description:
-      "Campuran sayuran rebus yang diaduk rata dengan parutan kelapa berbumbu aromatik.",
-    image: menu3.src,
-    fav: true,
+    price: null, // Tidak ada nama persis di menu. Kandidat: "Ayam Negeri Goreng" (45K) atau "Ayam Taliwang Personal" (50K)
   },
   {
     name: "Mangut Lele",
     description:
       "Ikan lele goreng yang dimasak dalam kuah santan pedas gurih khas Jawa.",
-    image: menu4.src,
+    image: menu3.src,
     fav: true,
+    price: 52000, // "Mangut Lele" - cocok persis di foto & menu
   },
   {
     name: "Nasi Goreng Kampung",
@@ -112,6 +111,7 @@ export const dishes = [
       "Nasi yang ditumis dengan bumbu halus (bawang dan cabai) serta campuran telur, disajikan bersama taburan bawang goreng, kerupuk, dan lalapan segar.",
     image: menu8.src,
     fav: false,
+    price: null, // Tidak ditemukan di menu
   },
   {
     name: "Mie Goreng Jawa",
@@ -119,6 +119,7 @@ export const dishes = [
       "Mie kuning tumis dengan campuran sayuran, potongan tahu, dan bumbu manis gurih khas Jawa.",
     image: menu14.src,
     fav: false,
+    price: null, // Tidak ditemukan di menu
   },
   {
     name: "Capcay Kuah",
@@ -126,6 +127,7 @@ export const dishes = [
       "Tumisan aneka sayuran seperti wortel, kubis, dan sawi putih dengan kuah gurih beraroma bawang.",
     image: menu15.src,
     fav: false,
+    price: 36000, // "Capcay Ayam" - terlihat ada isian ayam di foto
   },
   {
     name: "Nasi Goreng",
@@ -133,6 +135,7 @@ export const dishes = [
       "Nasi yang ditumis dengan bumbu gurih, campuran telur, dan irisan sayuran.",
     image: menu16.src,
     fav: false,
+    price: null, // Ambigu, ada beberapa varian Nasi Goreng di menu dengan harga berbeda
   },
   {
     name: "Capcay Kuah Seafood",
@@ -140,6 +143,7 @@ export const dishes = [
       "Tumisan sayuran campur dan udang yang disajikan panas-panas dengan kuah kental kaya rasa.",
     image: menu18.src,
     fav: false,
+    price: 48000, // "Capcay Seafood" - cocok persis (ada udang)
   },
   {
     name: "Ayam Bakar",
@@ -147,6 +151,7 @@ export const dishes = [
       "Nasi yang ditumis dengan bumbu halus (bawang dan cabai) serta campuran telur, disajikan bersama taburan bawang goreng, kerupuk, dan lalapan segar.",
     image: menu19.src,
     fav: false,
+    price: 48000, // "Ayam Negeri Bakar" - cocok kuat dengan foto ayam bakar utuh
   },
   {
     name: "Soto Daging / Empal Gentong",
@@ -154,6 +159,7 @@ export const dishes = [
       "Daging sapi dalam kuah santan kaya rempah, disajikan bersama emping renyah, sambal, dan kecap.",
     image: menu20.src,
     fav: false,
+    price: 75000, // "Soto Tangkar" - penyajian sambal, kecap, emping khas
   },
   {
     name: "Mie Goreng Sayur",
@@ -161,6 +167,7 @@ export const dishes = [
       "Mie kuning yang ditumis simpel bersama sawi hijau dan kubis.",
     image: menu22.src,
     fav: false,
+    price: null, // Tidak ditemukan di menu
   },
   {
     name: "Spaghetti Carbonara",
@@ -168,6 +175,7 @@ export const dishes = [
       "Pasta spaghetti dengan saus krim gurih, disajikan dengan taburan keju parut dan lada hitam.",
     image: menu25.src,
     fav: false,
+    price: 57000, // "Carbonara" - cocok persis
   },
   {
     name: "Iga Bakar Madu",
@@ -175,6 +183,7 @@ export const dishes = [
       "Iga sapi panggang berbalut saus madu manis gurih dengan taburan wijen, disajikan bersama sup kaldu bening beraroma daun bawang.",
     image: menu26.src,
     fav: false,
+    price: 78000, // "Iga Bakar" - cocok kuat, sup bening di foto sesuai deskripsi menu
   },
   {
     name: "Purple Sweet Latte",
@@ -182,6 +191,7 @@ export const dishes = [
       "Minuman susu berwarna ungu lembut dengan latte art di atasnya, cocok dinikmati hangat maupun dingin.",
     image: menu28.src,
     fav: false,
+    price: 28000, // "Taro Latte" - warna & tekstur latte art cocok
   },
   {
     name: "Bubur Ayam",
@@ -189,6 +199,7 @@ export const dishes = [
       "Bubur nasi lembut dengan suwiran ayam, irisan daun bawang, dan taburan bawang goreng renyah.",
     image: menu30.src,
     fav: false,
+    price: null, // Tidak ditemukan di menu
   },
   {
     name: "Kentang Goreng",
@@ -196,6 +207,7 @@ export const dishes = [
       "Kentang goreng renyah keemasan, disajikan bersama saus sambal pedas ekstra.",
     image: menu36.src,
     fav: false,
+    price: 23000, // "Kentang Goreng" - cocok persis
   },
   {
     name: "Cah Kangkung",
@@ -203,6 +215,7 @@ export const dishes = [
       "Kangkung segar yang ditumis dengan bawang putih dan cabai merah, gurih dengan sedikit rasa pedas.",
     image: menu39.src,
     fav: false,
+    price: 22000, // "Ca Kangkung" - cocok persis
   },
   {
     name: "Ikan Asam Manis",
@@ -210,6 +223,7 @@ export const dishes = [
       "Potongan ikan goreng renyah berbalut saus asam manis, disajikan dengan irisan mentimun, tomat, dan perasan lemon segar.",
     image: menu40.src,
     fav: false,
+    price: 168000, // "Gurame Asam Manis" - fillet besar dengan saus asam manis & lemon
   },
   {
     name: "Ayam Crispy",
@@ -217,6 +231,7 @@ export const dishes = [
       "Potongan ayam goreng tepung yang renyah di luar dan juicy di dalam, cocok disantap bersama saus sambal tomat.",
     image: menu42.src,
     fav: false,
+    price: null, // Tidak ditemukan di menu, bentuk pada foto kurang jelas
   },
   {
     name: "Nasi Goreng Kambing",
@@ -224,6 +239,7 @@ export const dishes = [
       "Nasi goreng dengan campuran daging, disajikan bersama kerupuk, tomat, dan mentimun segar.",
     image: menu43.src,
     fav: false,
+    price: null, // Tidak ditemukan di menu (tidak ada varian kambing)
   },
   {
     name: "Sayap Ayam Bakar",
@@ -231,6 +247,7 @@ export const dishes = [
       "Sayap ayam panggang berbalut saus barbeku manis pedas, disajikan bersama lalapan segar.",
     image: menu48.src,
     fav: false,
+    price: null, // Tidak ada nama "Sayap" spesifik di menu
   },
   {
     name: "Sup Pedas Seafood",
@@ -238,6 +255,7 @@ export const dishes = [
       "Kuah pedas kaya rempah dengan bakso ikan, jamur, dan tomat segar, cocok untuk penggemar rasa hangat menggigit.",
     image: menu49.src,
     fav: false,
+    price: 53000, // "Tomyum Seafood" - cocok kuat, kuah pedas + isian seafood
   },
   {
     name: "Tahu Goreng Sambal Kecap",
@@ -245,6 +263,7 @@ export const dishes = [
       "Tahu goreng berbalut tepung renyah, disajikan bersama sambal kecap pedas dengan potongan bawang dan cabai rawit.",
     image: menu50.src,
     fav: false,
+    price: null, // Tidak ditemukan di menu
   },
   {
     name: "Ikan Fillet Asam Manis",
@@ -252,6 +271,7 @@ export const dishes = [
       "Fillet ikan goreng disiram saus asam manis dengan potongan paprika dan bawang bombay, ditaburi wijen.",
     image: menu51.src,
     fav: false,
+    price: null, // Foto menunjukkan ikan utuh (bukan fillet), tidak ada kandidat pasti berbeda dari menu40
   },
   {
     name: "Gurame Goreng Crispy",
@@ -259,6 +279,47 @@ export const dishes = [
       "Ikan gurame utuh yang digoreng garing renyah, disajikan bersama irisan mentimun dan tomat segar.",
     image: menu52.src,
     fav: false,
+    price: 136000, // "Gurame Goreng" - cocok persis, gurame utuh digoreng garing
+  },
+  {
+    name: "Frapucino Oreo",
+    description:
+      "Minuman coklat dingin creamy bertekstur lembut, disajikan dengan satu scoop es krim vanila dan siraman saus coklat di atasnya.",
+    image: menu32.src,
+    fav: false,
+    price: 30000, // "Frapucino Oreo"
+  },
+  {
+    name: "Wedang Sereh Lemon",
+    description:
+      "Minuman hangat berwarna kuning keemasan beraroma sereh segar, disajikan panas dengan irisan lemon di dalamnya.",
+    image: menu38.src,
+    fav: false,
+    price: 20000, // "Wedang Sereh Lemon"
+  },
+  {
+    name: "Wedang Uwuh",
+    description:
+      "Minuman rempah tradisional berwarna merah pekat yang disajikan hangat, dengan aroma rempah yang khas dan menghangatkan.",
+    image: menu44.src,
+    fav: false,
+    price: 22000, // "Wedang Uwuh"
+  },
+  {
+    name: "Kopi Susu Panas",
+    description:
+      "Kopi susu hangat dengan lapisan foam lembut di atasnya, disajikan bersama sachet gula aren pendamping.",
+    image: menu45.src,
+    fav: false,
+    price: 23000, // "Kopi Susu Panas"
+  },
+  {
+    name: "Es Kopi Susu",
+    description:
+      "Kopi susu dingin dengan lapisan foam creamy di atasnya, disajikan segar dengan sedotan.",
+    image: menu47.src,
+    fav: false,
+    price: 25000, // "Es Kopi Susu"
   },
 ];
 

@@ -9,12 +9,13 @@ import {
   packageSets,
 } from "@/lib/taman-luku-data";
 import Image from "next/image";
+import { formatRupiah } from "@/lib/utils";
 
 const sections = [
   { id: "nasi-box", label: "Nasi Box" },
   { id: "prasmanan", label: "Prasmanan / Buffet" },
   { id: "paket-ber-5", label: "Paket Ber 5" },
-  { id: "paket-reguler", label: "Paket Reguler" },
+  { id: "ala-carte", label: "Ala Carte" },
 ];
 
 export function MenuCatalog() {
@@ -105,8 +106,8 @@ export function MenuCatalog() {
         </div>
       </MenuSection>
       <MenuSection
-        id="paket-reguler"
-        title="Paket Reguler"
+        id="ala-carte"
+        title="Ala Carte"
         subtitle="Pilihan sajian individual dari dapur Taman Luku"
       >
         <div className="ala-grid">
@@ -123,6 +124,9 @@ export function MenuCatalog() {
               </div>
               <h3>{dish.name}</h3>
               <p>{dish.description}</p>
+              {dish.price != null ? (
+                <strong>{formatRupiah(dish.price)}</strong>
+              ) : null}
             </article>
           ))}
         </div>
