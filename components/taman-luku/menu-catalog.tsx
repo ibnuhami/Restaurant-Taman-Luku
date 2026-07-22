@@ -4,9 +4,11 @@ import { Search } from "lucide-react";
 import { useMemo, useState } from "react";
 import {
   dishes,
-  buffetPrices,
-  packagePrices,
-  packageSets,
+  buffetMenu,
+  nasiBoxMenu,
+  groupPackages5,
+  groupPackages10,
+  specialMenu,
 } from "@/lib/taman-luku-data";
 import Image from "next/image";
 import { formatRupiah } from "@/lib/utils";
@@ -15,6 +17,7 @@ const sections = [
   { id: "nasi-box", label: "Nasi Box" },
   { id: "prasmanan", label: "Prasmanan / Buffet" },
   { id: "paket-ber-5", label: "Paket Ber 5" },
+  { id: "paket-ber-10", label: "Paket Ber 10" },
   { id: "ala-carte", label: "Ala Carte" },
 ];
 
@@ -53,55 +56,57 @@ export function MenuCatalog() {
         subtitle="Cocok untuk acara kantor, gathering, dan rombongan"
       >
         <div className="package-list">
-          {packagePrices.map((price) => (
-            <PackageCard key={price} price={price} />
+          {nasiBoxMenu.map((tier) => (
+            <PackageCard key={tier.price} tier={tier} />
           ))}
         </div>
       </MenuSection>
+
       <MenuSection
         id="prasmanan"
         title="List Menu Prasmanan"
         subtitle="Pilihan hidangan lengkap untuk perayaan dan jamuan bersama"
       >
         <div className="buffet-grid">
-          {buffetPrices.map((price) => (
-            <PackageCard key={price} price={price} />
+          {buffetMenu.map((tier) => (
+            <BuffetCard key={tier.price} tier={tier} />
           ))}
         </div>
         <div className="special-grid">
-          {[
-            ["Pepes Jamur", "Rp 20.000"],
-            ["Sate Jamur", "Rp 25.000"],
-            ["Sate Ayam Tjap Tjip Tjup", "Rp 38.000"],
-          ].map(([name, price]) => (
-            <article className="special-card" key={name}>
+          {specialMenu.map((item) => (
+            <article className="special-card" key={item.name}>
               <small>Menu spesial</small>
-              <h3>{name}</h3>
-              <strong>{price}</strong>
+              <h3>{item.name}</h3> 
+              <strong>{item.price}</strong>
+              <ul>
+                {item.items.map((food) => (
+                  <li key={food}>{food}</li>
+                ))}
+              </ul>
             </article>
           ))}
         </div>
       </MenuSection>
+
       <MenuSection
         id="paket-ber-5"
         title="Paket Ber 5"
         subtitle="Paket lengkap untuk 5 orang"
       >
         <div className="group-grid">
-          {[
-            ["B", "Rp 300.000"],
-            ["D", "Rp 350.000"],
-            ["C", "Rp 325.000"],
-            ["A", "Rp 275.000"],
-          ].map(([name, price]) => (
-            <article className="group-card" key={name}>
-              <h3>{name}</h3>
-              <strong>{price}</strong>
-              <p>
-                Nasi · Gurame Goreng · Pepes Nila · Capcay Ayam · Mendoan ·
-                Sambal Terasi · Buah · Teh
-              </p>
-            </article>
+          {groupPackages5.map((group) => (
+            <GroupCard key={group.label} group={group} />
+          ))}
+        </div>
+      </MenuSection>
+      <MenuSection
+        id="paket-ber-10"
+        title="Paket Ber 10"
+        subtitle="Paket lengkap untuk 10 orang"
+      >
+        <div className="group-grid">
+          {groupPackages10.map((group) => (
+            <GroupCard key={group.label} group={group} />
           ))}
         </div>
       </MenuSection>
@@ -157,12 +162,13 @@ function MenuSection({
     </section>
   );
 }
-function PackageCard({ price }: { price: string }) {
+
+function PackageCard({ tier }: { tier: (typeof nasiBoxMenu)[number] }) {
   return (
     <article className="package-card">
-      <h3>{price}</h3>
+      <h3>{tier.price}</h3>
       <div className="package-columns">
-        {packageSets.map((set) => (
+        {tier.packages.map((set) => (
           <div key={set.label}>
             <strong>{set.label}</strong>
             <ul>
@@ -173,6 +179,53 @@ function PackageCard({ price }: { price: string }) {
           </div>
         ))}
       </div>
+    </article>
+  );
+}
+
+// Dipakai oleh Paket Ber 5 & Paket Ber 10: tiap paket punya harga dan isi menu sendiri.
+function GroupCard({
+  group,
+}: {
+  group: { label: string; price: string; items: string[] };
+}) {
+  return (
+    <article className="group-card">
+      <h3>{group.label}</h3>
+      <strong>{group.price}</strong>
+      <ul>
+        {group.items.map((item) => (
+          <li key={item}>{item}</li>
+        ))}
+      </ul>
+    </article>
+  );
+}
+
+function BuffetCard({ tier }: { tier: (typeof buffetMenu)[number] }) {
+  return (
+    <article className="package-card">
+      <h3>{tier.price}</h3>
+      {"packages" in tier ? (
+        <div className="package-columns">
+          {tier.packages!.map((set) => (
+            <div key={set.label}>
+              <strong>{set.label}</strong>
+              <ul>
+                {set.items.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+      ) : (
+        <ul>
+          {tier.items.map((item) => (
+            <li key={item}>{item}</li>
+          ))}
+        </ul>
+      )}
     </article>
   );
 }

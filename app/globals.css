@@ -167,7 +167,7 @@ button, input { font: inherit; }
 .menu-section { scroll-margin-top: 110px; margin-bottom: 82px; }
 .menu-section > p { margin: 8px 0 28px; color: var(--muted-foreground); }
 .package-list { width: min(850px, 100%); margin-inline: auto; display: flex; flex-direction: column; gap: 20px; }
-.package-card, .special-card, .group-card { border: 1px solid var(--primary); border-radius: 18px; padding: 24px; background: color-mix(in srgb, var(--card) 86%, transparent); }
+.package-card, .special-card, .group-card { border: 1px solid var(--primary); border-radius: 18px; padding: 24px; background: color-mix(in srgb, var(--card) 86%, transparent);}
 .package-card h3, .special-card h3, .group-card h3 { margin: 0 0 16px; color: var(--primary); font: 600 2rem var(--font-playfair), serif; }
 .package-columns { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; border-top: 1px solid #54603a; padding-top: 18px; }
 .package-columns strong { display: inline-block; border: 1px solid var(--primary); border-radius: 999px; padding: 2px 9px; color: #e5d9b8; font-size: .7rem; }
