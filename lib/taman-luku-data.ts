@@ -140,7 +140,7 @@ export const dishes = [
   {
     name: "Soto Tangkar",
     description:
-      "Potongan daging sapi empuk yang direbus lama dalam kuah santan kaya rempah hingga rasanya meresap sempurna, disajikan panas dengan emping renyah, sambal, dan kecap manis. Hangat, gurih, dan menenangkan di setiap seruputnya.",
+      "Iga dan daging sapi empuk yang direbus lama dalam kuah santan kaya rempah hingga rasanya meresap sempurna, disajikan panas dengan emping renyah, sambal, dan kecap manis. Hangat, gurih, dan menenangkan di setiap seruputnya — khas soto tangkar yang legendaris.",
     image: menu20.src,
     fav: false,
     price: 75000,
@@ -148,7 +148,7 @@ export const dishes = [
   {
     name: "Mie Goreng Seafood",
     description:
-      "Mie kuning ditumis sederhana bersama sawi hijau segar dan kubis renyah, menghasilkan rasa yang ringan namun tetap gurih memuaskan. Pilihan pas untuk yang ingin makan kenyang tanpa berat.",
+      "Mie kuning ditumis dengan bumbu gurih bersama udang dan cumi segar, sawi hijau, serta kubis renyah yang menambah kesegaran di setiap suapan. Perpaduan rasa laut dan bumbu tumis yang kaya membuatnya jadi pilihan mie goreng paling istimewa.",
     image: menu22.src,
     fav: false,
     price: 48000,
@@ -164,7 +164,7 @@ export const dishes = [
   {
     name: "Iga Bakar",
     description:
-      "Iga sapi empuk yang dipanggang hingga karamelisasi sempurna dengan balutan saus madu manis gurih beraroma wangi, ditaburi wijen renyah di atasnya. Disajikan bersama sup kaldu bening beraroma daun bawang yang menyegarkan — perpaduan manis, gurih, dan hangat dalam satu piring.",
+      "Iga sapi empuk yang dipanggang hingga karamelisasi sempurna dengan balutan saus manis gurih beraroma wangi, ditaburi wijen renyah di atasnya. Disajikan bersama sup kaldu bening beraroma daun bawang yang menyegarkan — perpaduan manis, gurih, dan hangat dalam satu piring.",
     image: menu26.src,
     fav: false,
     price: 78000,
@@ -172,7 +172,7 @@ export const dishes = [
   {
     name: "Sup Iga",
     description:
-      "Bubur nasi lembut yang dimasak hingga teksturnya creamy sempurna, dilengkapi suwiran ayam gurih, irisan daun bawang segar, dan taburan bawang goreng renyah. Hangat dan mengenyangkan, cocok untuk sarapan atau santapan kapan saja.",
+      "Kuah bening hangat yang gurih alami dari kaldu iga sapi yang dimasak perlahan hingga empuk dan mudah lepas dari tulangnya, dilengkapi irisan wortel, tomat, dan daun bawang segar. Sajian hangat yang cocok untuk menghangatkan tubuh sekaligus memanjakan lidah.",
     image: menu30.src,
     fav: false,
     price: 78000,
@@ -204,7 +204,7 @@ export const dishes = [
   {
     name: "Nasi Goreng Ayam",
     description:
-      "Nasi goreng istimewa dengan potongan sei sapi asap yang gurih dan sedikit smoky, menambah dimensi rasa pada nasi goreng klasik. Disajikan bersama kerupuk renyah serta irisan tomat dan mentimun segar — pilihan tepat bagi pencinta cita rasa yang lebih kaya dan berkarakter.",
+      "Nasi goreng gurih dengan suwiran ayam empuk yang dimasak bersama bumbu meresap sempurna, menambah cita rasa gurih di setiap suapan. Disajikan bersama kerupuk renyah serta irisan tomat dan mentimun segar — pilihan klasik yang selalu memuaskan.",
     image: menu16.src,
     fav: false,
     price: 43000,
@@ -212,7 +212,7 @@ export const dishes = [
   {
     name: "Ayam Taliwang Utuh",
     description:
-      "Sayap ayam yang dipanggang hingga matang sempurna dengan balutan saus barbeku manis pedas yang mengilap menggoda, disajikan bersama lalapan segar. Setiap gigitan terasa juicy dengan sentuhan smoky yang khas.",
+      "Ayam kampung utuh khas Lombok yang dibakar dengan balutan bumbu merah pedas beraroma kuat, menghasilkan cita rasa gurih pedas yang membakar lidah dengan cara yang memuaskan. Disajikan bersama lalapan segar untuk menyeimbangkan sensasi pedasnya yang khas.",
     image: menu48.src,
     fav: false,
     price: 50000,
@@ -220,7 +220,7 @@ export const dishes = [
   {
     name: "Tomyum Seafood",
     description:
-      "Kuah pedas kaya rempah yang mengepul hangat, berisi bakso ikan kenyal, jamur, dan tomat segar. Cocok untuk penggemar sensasi rasa hangat menggigit yang menghangatkan tubuh sekaligus memanjakan lidah.",
+      "Kuah pedas asam kaya rempah ala Thailand yang mengepul hangat, berisi udang, cumi, bakso ikan kenyal, jamur, dan tomat segar. Cocok untuk penggemar sensasi rasa pedas asam menggigit yang menghangatkan tubuh sekaligus memanjakan lidah.",
     image: menu49.src,
     fav: true,
     price: 53000,
@@ -236,13 +236,13 @@ export const dishes = [
   {
     name: "Gurame Asam Manis",
     description:
-      "Ikan nila segar yang digoreng garing keemasan hingga renyah di kulitnya namun daging putihnya tetap lembut dan gurih. Cita rasa sederhana yang otentik, paling nikmat disantap dengan sambal dan lalapan segar.",
+      "Ikan gurame goreng garing yang disiram saus asam manis kaya rasa dengan potongan paprika dan bawang bombay, memberi keseimbangan rasa manis, asam, dan gurih di setiap suapan. Kulitnya renyah, dagingnya lembut — sajian favorit untuk momen makan bersama.",
     image: menu51.src,
     fav: false,
     price: 168000,
   },
   {
-    name: "Gurame Goreng Crispy",
+    name: "Gurame Goreng",
     description:
       "Ikan gurame utuh segar yang digoreng hingga garing sempurna dari kepala sampai ekor, menghasilkan kulit renyah dan daging lembut di dalamnya. Disajikan bersama irisan mentimun dan tomat segar — sajian andalan untuk momen makan bersama keluarga.",
     image: menu52.src,
