@@ -114,28 +114,12 @@ export const dishes = [
     price: 37000,
   },
   {
-    name: "Mie Goreng Jawa",
-    description:
-      "Mie kuning kenyal yang ditumis dengan bumbu manis gurih khas Jawa, berpadu dengan sayuran segar dan potongan tahu lembut. Setiap helai mie menyerap bumbu secara merata, memberikan cita rasa autentik yang menghangatkan.",
-    image: menu14.src,
-    fav: false,
-    price: null,
-  },
-  {
     name: "Capcay Kuah",
     description:
       "Sajian sayuran sehat berwarna-warni — wortel, kubis, dan sawi putih — ditumis ringan lalu disiram kuah gurih beraroma bawang yang hangat. Segar, ringan, dan cocok jadi pendamping sempurna untuk menu utama apa pun.",
     image: menu15.src,
     fav: false,
     price: 36000,
-  },
-  {
-    name: "Nasi Goreng",
-    description:
-      "Nasi goreng klasik dengan bumbu gurih yang meresap sempurna, dipadukan campuran telur lembut dan irisan sayuran segar. Sederhana namun selalu memuaskan, cocok untuk santapan kapan saja.",
-    image: menu16.src,
-    fav: false,
-    price: null,
   },
   {
     name: "Capcay Kuah Seafood",
@@ -154,7 +138,7 @@ export const dishes = [
     price: 48000,
   },
   {
-    name: "Soto Daging / Empal Gentong",
+    name: "Soto Tangkar",
     description:
       "Potongan daging sapi empuk yang direbus lama dalam kuah santan kaya rempah hingga rasanya meresap sempurna, disajikan panas dengan emping renyah, sambal, dan kecap manis. Hangat, gurih, dan menenangkan di setiap seruputnya.",
     image: menu20.src,
@@ -162,12 +146,12 @@ export const dishes = [
     price: 75000,
   },
   {
-    name: "Mie Goreng Sayur",
+    name: "Mie Goreng Seafood",
     description:
       "Mie kuning ditumis sederhana bersama sawi hijau segar dan kubis renyah, menghasilkan rasa yang ringan namun tetap gurih memuaskan. Pilihan pas untuk yang ingin makan kenyang tanpa berat.",
     image: menu22.src,
     fav: false,
-    price: null,
+    price: 48000,
   },
   {
     name: "Spaghetti Carbonara",
@@ -178,7 +162,7 @@ export const dishes = [
     price: 57000,
   },
   {
-    name: "Iga Bakar Madu",
+    name: "Iga Bakar",
     description:
       "Iga sapi empuk yang dipanggang hingga karamelisasi sempurna dengan balutan saus madu manis gurih beraroma wangi, ditaburi wijen renyah di atasnya. Disajikan bersama sup kaldu bening beraroma daun bawang yang menyegarkan — perpaduan manis, gurih, dan hangat dalam satu piring.",
     image: menu26.src,
@@ -186,20 +170,12 @@ export const dishes = [
     price: 78000,
   },
   {
-    name: "Purple Sweet Latte",
-    description:
-      "Minuman susu lembut berwarna ungu cantik dari ubi jalar, disajikan dengan latte art yang menawan di atasnya. Rasanya manis creamy yang menenangkan, cocok dinikmati hangat maupun dingin sebagai teman bersantai.",
-    image: menu28.src,
-    fav: false,
-    price: 28000,
-  },
-  {
-    name: "Bubur Ayam",
+    name: "Sup Iga",
     description:
       "Bubur nasi lembut yang dimasak hingga teksturnya creamy sempurna, dilengkapi suwiran ayam gurih, irisan daun bawang segar, dan taburan bawang goreng renyah. Hangat dan mengenyangkan, cocok untuk sarapan atau santapan kapan saja.",
     image: menu30.src,
     fav: false,
-    price: null,
+    price: 78000,
   },
   {
     name: "Kentang Goreng",
@@ -218,14 +194,6 @@ export const dishes = [
     price: 22000,
   },
   {
-    name: "Ikan Asam Manis",
-    description:
-      "Ikan goreng renyah keemasan yang berbalut saus asam manis kaya rasa, dipadukan irisan mentimun dan tomat segar serta perasan lemon yang menyegarkan. Manis, asam, dan gurih berpadu sempurna dalam satu sajian.",
-    image: menu40.src,
-    fav: false,
-    price: 168000,
-  },
-  {
     name: "Udang Crispy",
     description:
       "Udang pilihan yang dibalut tepung renyah lalu digoreng garing sempurna, menghasilkan lapisan luar yang kriuk namun dagingnya tetap kenyal dan juicy di dalam. Nikmat disantap hangat bersama saus sambal tomat sebagai camilan yang bikin ketagihan.",
@@ -234,23 +202,23 @@ export const dishes = [
     price: 42000,
   },
   {
-    name: "Nasi Goreng Sei Sapi",
+    name: "Nasi Goreng Ayam",
     description:
       "Nasi goreng istimewa dengan potongan sei sapi asap yang gurih dan sedikit smoky, menambah dimensi rasa pada nasi goreng klasik. Disajikan bersama kerupuk renyah serta irisan tomat dan mentimun segar — pilihan tepat bagi pencinta cita rasa yang lebih kaya dan berkarakter.",
-    image: menu43.src,
+    image: menu16.src,
     fav: false,
-    price: 52000,
+    price: 43000,
   },
   {
-    name: "Sayap Ayam Bakar",
+    name: "Ayam Taliwang Utuh",
     description:
       "Sayap ayam yang dipanggang hingga matang sempurna dengan balutan saus barbeku manis pedas yang mengilap menggoda, disajikan bersama lalapan segar. Setiap gigitan terasa juicy dengan sentuhan smoky yang khas.",
     image: menu48.src,
     fav: false,
-    price: null,
+    price: 50000,
   },
   {
-    name: "Sup Pedas Seafood",
+    name: "Tomyum Seafood",
     description:
       "Kuah pedas kaya rempah yang mengepul hangat, berisi bakso ikan kenyal, jamur, dan tomat segar. Cocok untuk penggemar sensasi rasa hangat menggigit yang menghangatkan tubuh sekaligus memanjakan lidah.",
     image: menu49.src,
@@ -266,12 +234,12 @@ export const dishes = [
     price: 24000,
   },
   {
-    name: "Nila Goreng",
+    name: "Gurame Asam Manis",
     description:
       "Ikan nila segar yang digoreng garing keemasan hingga renyah di kulitnya namun daging putihnya tetap lembut dan gurih. Cita rasa sederhana yang otentik, paling nikmat disantap dengan sambal dan lalapan segar.",
     image: menu51.src,
     fav: false,
-    price: 42000,
+    price: 168000,
   },
   {
     name: "Gurame Goreng Crispy",
